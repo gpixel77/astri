@@ -1,0 +1,2229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Astri Pontoh Infant Care & Nanny Agency in Bali. Trusted infant care and professional nanny services for Russian, Kazakh and Ukrainian families.">
+<title>Astri Pontoh | Infant Care & Nanny Agency Bali</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --blue: #9BCFEA;
+    --blue-dark: #579FC8;
+    --blue-light: #EAF6FC;
+    --pink: #F5B8CB;
+    --pink-light: #FFF0F5;
+    --white: #FFFFFF;
+    --dark: #30485B;
+    --gray: #718393;
+    --border: #E4EDF3;
+    --shadow: 0 12px 35px rgba(67,116,147,.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+    background: white;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+.section {
+    padding: 95px 0;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--blue-dark);
+    background: var(--blue-light);
+    padding: 7px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 17px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    color: var(--gray);
+    max-width: 680px;
+    margin: auto;
+    font-size: 15px;
+}
+
+.center {
+    text-align: center;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 24px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--blue-dark);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #3D85B0;
+    transform: translateY(-3px);
+}
+
+.btn-pink {
+    background: var(--pink);
+    color: #75445A;
+}
+
+.btn-pink:hover {
+    background: #F0A6BE;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid var(--blue-dark);
+    color: var(--blue-dark);
+    background: white;
+}
+
+.btn-outline:hover {
+    background: var(--blue-light);
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    background: linear-gradient(135deg,var(--blue),var(--pink));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Playfair Display',serif;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.logo-text h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 19px;
+    line-height: 1.2;
+}
+
+.logo-text span {
+    color: var(--gray);
+    font-size: 10px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--blue-dark);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    background: none;
+    border: none;
+    color: var(--dark);
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    background:
+        radial-gradient(circle at 85% 15%,#FDE5EF 0,transparent 28%),
+        radial-gradient(circle at 10% 90%,#DDF1FC 0,transparent 35%),
+        linear-gradient(120deg,#F3FAFE,#FFFFFF 55%,#FFF4F7);
+    padding: 90px 0 100px;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.trust-label {
+    display: inline-block;
+    background: white;
+    border: 1px solid var(--border);
+    padding: 10px 16px;
+    border-radius: 40px;
+    font-size: 11px;
+    color: var(--blue-dark);
+    font-weight: 700;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display',serif;
+    font-size: clamp(39px,5vw,59px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--blue-dark);
+}
+
+.hero-text {
+    color: var(--gray);
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.hero-note {
+    padding: 15px 19px;
+    border-left: 3px solid var(--pink);
+    background: rgba(255,255,255,.8);
+    color: var(--gray);
+    font-size: 13px;
+    margin: 25px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.hero-visual {
+    position: relative;
+}
+
+.hero-image {
+    min-height: 490px;
+    border-radius: 190px 190px 35px 35px;
+    background:
+        linear-gradient(180deg,rgba(48,72,91,.02),rgba(48,72,91,.12)),
+        url('12.jpeg');
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 25px 60px rgba(77,130,163,.16);
+}
+
+.floating-card {
+    position: absolute;
+    bottom: 30px;
+    left: -45px;
+    padding: 19px;
+    background: white;
+    border-radius: 17px;
+    box-shadow: var(--shadow);
+    max-width: 220px;
+}
+
+.floating-card strong {
+    font-family: 'Playfair Display',serif;
+    font-size: 17px;
+    display: block;
+}
+
+.floating-card span {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+/* FLOATING CARD - MOBILE */
+@media(max-width: 768px) {
+    .floating-card {
+        left: -10px;
+        bottom: 20px;
+        max-width: 185px;
+        padding: 13px 15px;
+        border-radius: 14px;
+    }
+
+    .floating-card strong {
+        font-size: 15px;
+    }
+
+    .floating-card span {
+        font-size: 10px;
+        line-height: 1.5;
+        display: block;
+    }
+}
+
+/* INTRO */
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.intro-image {
+    position: relative;
+    min-height: 460px;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    background: var(--blue-light);
+}
+
+.founder-slides,
+.founder-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.founder-slide {
+    object-fit: cover;
+    object-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.founder-slide.active {
+    opacity: 1;
+}
+
+.founder-slider-dots {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    z-index: 2;
+}
+
+.founder-slider-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: 1px solid white;
+    border-radius: 50%;
+    background: rgba(255,255,255,.55);
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.founder-slider-dot.active {
+    width: 25px;
+    border-radius: 20px;
+    background: white;
+}
+
+.founder-slider-arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 38px;
+    height: 38px;
+    border: 0;
+    border-radius: 50%;
+    color: var(--dark);
+    background: rgba(255,255,255,.88);
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: .25s ease;
+}
+
+.founder-slider-arrow:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.08);
+}
+
+.founder-slider-arrow.prev { left: 15px; }
+.founder-slider-arrow.next { right: 15px; }
+
+@media (prefers-reduced-motion: reduce) {
+    .founder-slide { transition: none; }
+}
+
+.intro-content h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.intro-content p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.founder-label {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 25px;
+}
+
+.founder-icon {
+    width: 48px;
+    height: 48px;
+    background: var(--pink-light);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+}
+
+.founder-label strong {
+    display: block;
+    font-size: 14px;
+}
+
+.founder-label span {
+    font-size: 12px;
+    color: var(--gray);
+}
+
+/* ABOUT */
+
+.about {
+    background: var(--blue-light);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 23px;
+    margin-top: 48px;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 22px;
+    padding: 30px 25px;
+    box-shadow: 0 8px 25px rgba(70,120,150,.05);
+    transition: .3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.feature-icon {
+    width: 53px;
+    height: 53px;
+    border-radius: 16px;
+    background: var(--pink-light);
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.feature-card:nth-child(2) .feature-icon {
+    background: var(--blue-light);
+}
+
+.feature-card h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 13px;
+    color: var(--gray);
+}
+
+/* SERVICES */
+
+.services {
+    background: white;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 27px;
+    margin-top: 50px;
+}
+
+.service-card {
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    overflow: hidden;
+    transition: .3s;
+    background: white;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.service-top {
+    padding: 35px;
+    background: linear-gradient(135deg,#E8F6FC,#F9FCFE);
+}
+
+.service-card:nth-child(2) .service-top {
+    background: linear-gradient(135deg,#FFF0F5,#FFFAFC);
+}
+
+.service-icon {
+    font-size: 34px;
+    margin-bottom: 14px;
+}
+
+.service-top h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.service-body {
+    padding: 30px 35px;
+}
+
+.service-body p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.service-list {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.service-list li {
+    font-size: 13px;
+    margin-bottom: 13px;
+    display: flex;
+    gap: 10px;
+}
+
+.service-list li::before {
+    content: "✓";
+    color: var(--blue-dark);
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* TESTIMONIALS */
+
+.testimonials {
+    background:
+        radial-gradient(circle at 5% 10%,#EAF6FC,transparent 35%),
+        radial-gradient(circle at 95% 90%,#FFF0F5,transparent 35%),
+        #FFFFFF;
+    overflow: hidden;
+}
+
+.review-header {
+    max-width: 720px;
+    margin: auto;
+    text-align: center;
+}
+
+.review-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    border: 1px solid var(--border);
+    padding: 10px 20px;
+    border-radius: 50px;
+    margin-top: 22px;
+    box-shadow: var(--shadow);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.stars {
+    color: #F4B942;
+    letter-spacing: 2px;
+    font-size: 16px;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 23px;
+    margin-top: 50px;
+}
+
+.review-card {
+    background: rgba(255,255,255,.95);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 27px;
+    box-shadow: 0 10px 30px rgba(67,116,147,.07);
+    transition: .3s ease;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.review-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 17px 35px rgba(67,116,147,.13);
+    border-color: var(--pink);
+}
+
+.review-stars {
+    color: #F4B942;
+    font-size: 17px;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+.review-quote {
+    font-family: 'Playfair Display',serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--dark);
+    flex-grow: 1;
+}
+
+.review-divider {
+    width: 45px;
+    height: 3px;
+    border-radius: 10px;
+    background: linear-gradient(90deg,var(--blue),var(--pink));
+    margin: 22px 0 15px;
+}
+
+.review-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.review-avatar {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    font-family: 'Playfair Display',serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.review-card:nth-child(even) .review-avatar {
+    background: var(--pink-light);
+    color: #C47A98;
+}
+
+.review-author strong {
+    display: block;
+    font-size: 12px;
+}
+
+.review-author span {
+    display: block;
+    font-size: 11px;
+    color: var(--gray);
+}
+
+.review-bottom {
+    text-align: center;
+    margin-top: 42px;
+}
+
+.review-bottom p {
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 18px;
+}
+
+/* RATE NOTICE */
+
+.rate-notice {
+    padding: 65px 0;
+    background: linear-gradient(110deg,#DDF1FC,#FFF0F5);
+}
+
+.notice-box {
+    background: rgba(255,255,255,.85);
+    padding: 35px;
+    border-radius: 22px;
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.notice-box h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.notice-box p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+/* CONSULTATION */
+
+.consultation {
+    background: #F7FBFE;
+}
+
+.consult-grid {
+    display: grid;
+    grid-template-columns: 1fr .9fr;
+    gap: 30px;
+    margin-top: 45px;
+    align-items: start;
+}
+
+.form-card,.summary-card {
+    background: white;
+    border-radius: 23px;
+    padding: 32px;
+    box-shadow: var(--shadow);
+}
+
+.form-card h3,.summary-card h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group select,
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    font-size: 13px;
+    outline: none;
+    background: #FCFEFF;
+    color: var(--dark);
+    transition: .3s;
+}
+
+.form-group select:focus,
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--blue-dark);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 105px;
+}
+
+.summary-card {
+    background: linear-gradient(145deg,#EAF6FC,#FFF2F6);
+    position: sticky;
+    top: 105px;
+}
+
+.summary-card h3 {
+    margin-bottom: 10px;
+}
+
+.summary-card > p {
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+.summary-item {
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(100,130,150,.15);
+}
+
+.summary-item span {
+    display: block;
+    font-size: 11px;
+    color: var(--gray);
+    margin-bottom: 4px;
+}
+
+.summary-item strong {
+    font-size: 13px;
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.summary-actions {
+    display: grid;
+    gap: 11px;
+    margin-top: 25px;
+}
+
+.summary-actions .btn {
+    width: 100%;
+}
+
+.copy-status {
+    text-align: center;
+    font-size: 12px;
+    color: var(--blue-dark);
+    margin-top: 10px;
+}
+
+/* FAQ */
+
+.faq {
+    background: white;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: 45px auto 0;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--border);
+}
+
+.faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 23px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark);
+    gap: 15px;
+}
+
+.faq-question span {
+    color: var(--blue-dark);
+    font-size: 22px;
+    transition: .3s;
+}
+
+.faq-answer {
+    display: none;
+    color: var(--gray);
+    font-size: 13px;
+    padding: 0 30px 23px 5px;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-item.active .faq-question span {
+    transform: rotate(45deg);
+}
+
+/* FINAL CTA */
+
+.final-cta {
+    background: linear-gradient(120deg,#DDF1FC,#FCE5EF);
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.final-cta h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: clamp(30px,4vw,42px);
+    margin-bottom: 15px;
+}
+
+.final-cta p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #30485B;
+    color: white;
+    padding: 65px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 45px;
+}
+
+.footer-brand h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    font-size: 13px;
+    color: #C6D5DF;
+    max-width: 370px;
+}
+
+.footer-column h3 {
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.footer-column a,
+.footer-column p {
+    display: block;
+    color: #C6D5DF;
+    font-size: 13px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.footer-column a:hover {
+    color: var(--pink);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.15);
+    padding-top: 23px;
+    text-align: center;
+    color: #B8C9D5;
+    font-size: 11px;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+    background: #25D366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-5px);
+}
+
+/* RESPONSIVE TABLET */
+
+@media(max-width: 1000px) {
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .review-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media(max-width: 768px) {
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: white;
+        flex-direction: column;
+        align-items: stretch;
+        box-shadow: var(--shadow);
+        gap: 18px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .nav-links .btn {
+        width: fit-content;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid,
+    .intro-grid,
+    .consult-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid {
+        gap: 35px;
+    }
+
+    .hero-visual {
+        margin: 20px 15px 0;
+    }
+
+    .hero-image {
+        min-height: 390px;
+    }
+
+    .floating-card {
+        left: -10px;
+    }
+
+    .intro-grid {
+        gap: 35px;
+    }
+
+    .intro-image {
+        min-height: 350px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-card {
+        position: static;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+}
+
+/* RESPONSIVE SMALL PHONE */
+
+@media(max-width: 600px) {
+
+    .review-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 32px;
+    }
+
+    .review-card {
+        padding: 25px;
+    }
+
+    .review-quote {
+        font-size: 15px;
+    }
+
+    .review-bottom {
+        margin-top: 30px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .form-card,.summary-card {
+        padding: 23px 19px;
+    }
+
+    .service-body,.service-top {
+        padding: 25px;
+    }
+
+    .whatsapp-float {
+        right: 15px;
+        bottom: 15px;
+        padding: 12px 16px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            <div class="logo-icon">AP</div>
+            <div class="logo-text">
+                <h3>Astri Pontoh</h3>
+                <span>Infant Care & Nanny Agency • Bali</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#about">About Astri</a>
+            <a href="#services">Agency & Care</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#consultation">Consultation Builder</a>
+            <a href="#faq">FAQ</a>
+            <a href="https://wa.me/6282291969064" target="_blank" class="btn btn-primary">
+                Consult Astri ↗
+            </a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="trust-label">
+                ✦ Trusted by Russian, Kazakh & Ukrainian Families in Bali
+            </div>
+
+            <h1>
+                Gentle Infant Care & Trusted <span>Nannies in Bali</span> with Astri Pontoh
+            </h1>
+
+            <p class="hero-text">
+                Hello, I am Astri Pontoh. Over years of dedicated infant and baby care in Bali, I have had the privilege of caring for precious babies and young children for families from Kazakhstan, Russia, and Ukraine.
+            </p>
+
+            <p class="hero-text">
+                I deeply love children, and families warmly welcome me to care for their little ones—and whenever you need additional professional nannies through my agency, I connect you with carefully chosen caregivers I trust.
+            </p>
+
+            <div class="hero-note">
+                <strong>Rates & Working Hours by Direct Consultation:</strong>
+                Every family's schedule and care arrangement in Bali is unique. Please contact Owner Astri Pontoh directly to discuss tailored rates and working hours for your family.
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#consultation" class="btn btn-primary">
+                    Open Consultation Builder →
+                </a>
+
+                <a href="https://wa.me/6282291969064" target="_blank" class="btn btn-outline">
+                    WhatsApp +62 822 9196 9064
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-image"></div>
+
+            <div class="floating-card">
+                <strong>Astri Pontoh</strong>
+                <span>Infant Caregiver & Nanny Agency Founder in Bali</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- INTRO -->
+
+<section class="section intro">
+    <div class="container intro-grid">
+
+        <div class="intro-image" id="founderSlider" aria-label="Photos of Astri Pontoh">
+            <div class="founder-slides">
+                <!-- Ganti nama file di bawah sesuai foto Astri yang kamu miliki -->
+                <img class="founder-slide active" src="3.jpeg" alt="Astri Pontoh - photo 1">
+                <img class="founder-slide" src="2.jpeg" alt="Astri Pontoh - photo 2">
+            </div>
+
+            <button class="founder-slider-arrow prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="founder-slider-arrow next" type="button" aria-label="Next photo">›</button>
+
+            <div class="founder-slider-dots" aria-label="Choose photo">
+                <button class="founder-slider-dot active" type="button" aria-label="Show photo 1"></button>
+                <button class="founder-slider-dot" type="button" aria-label="Show photo 2"></button>
+                <button class="founder-slider-dot" type="button" aria-label="Show photo 3"></button>
+            </div>
+        </div>
+
+        <div class="intro-content">
+
+            <span class="section-tag">Meet the Founder</span>
+
+            <h2>Astri Pontoh</h2>
+
+            <h4 style="color:#579FC8;margin-bottom:17px;">
+                Infant Care Specialist & Agency Owner
+            </h4>
+
+            <p>Bali • CIS Families</p>
+
+            <p>
+                Years of hands-on baby care with Kazakh, Russian, and Ukrainian families, plus a reliable network of professional nannies available through Astri.
+            </p>
+
+            <p>
+                Astri believes that every baby deserves gentle attention, a loving environment, and consistent care. Her personal experience and genuine affection for children are at the heart of her work.
+            </p>
+
+            <div class="founder-label">
+                <div class="founder-icon">♡</div>
+                <div>
+                    <strong>Personal Care with Love</strong>
+                    <span>Professional infant care in Bali</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+    <div class="container">
+
+        <div class="center">
+            <span class="section-tag">About Astri Pontoh</span>
+
+            <h2 class="section-title">
+                Why Babies & Parents Feel So Comfortably at Home
+            </h2>
+
+            <p class="section-description">
+                Caring for an infant requires patience, tenderness, attentiveness, and genuine love. Having worked for years with families from Kazakhstan, Russia, and Ukraine in Bali, Astri understands how meaningful it is for parents to entrust their baby to someone warm, steady, and respectful of family habits.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">🍼</div>
+                <h3>Years of Infant Care Experience</h3>
+                <p>
+                    Experienced in attentive day-to-day baby care—supporting feeding routines, soothing rest, gentle play, and calm transitions for babies and young children.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">♡</div>
+                <h3>Genuine Affection for Children</h3>
+                <p>
+                    Astri truly loves children and treats every baby with warmth and care. Families of the babies she cares for love having her look after their children again and again.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <h3>Experience with CIS Families</h3>
+                <p>
+                    Familiar with working alongside parents from Kazakhstan, Russia, and Ukraine living in or visiting Bali, adapting smoothly to each household's wishes.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="section services" id="services">
+    <div class="container">
+
+        <div class="center">
+            <span class="section-tag">Personal Care & Nanny Agency</span>
+
+            <h2 class="section-title">
+                Care Options Tailored Through Astri Pontoh
+            </h2>
+
+            <p class="section-description">
+                Whether you are seeking personal baby care with Astri or need additional professional nannies through her agency, rates and working hours are always discussed directly with Owner Astri Pontoh.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+
+                <div class="service-top">
+                    <div class="service-icon">👶</div>
+                    <span class="section-tag">Direct Care by Founder</span>
+                    <h3>Personal Infant & Baby Care by Astri Pontoh</h3>
+                </div>
+
+                <div class="service-body">
+                    <p>
+                        Dedicated, loving hands-on care directly from Astri Pontoh for babies and young children, ideal for families who value personal continuity, calm attentiveness, and years of trusted experience.
+                    </p>
+
+                    <ul class="service-list">
+                        <li>Hands-on baby care rooted in genuine warmth and patience</li>
+                        <li>Trusted by Russian, Kazakh, and Ukrainian families in Bali</li>
+                        <li>Rates and working hours arranged directly with Astri Pontoh</li>
+                    </ul>
+
+                    <a href="#consultation" class="btn btn-primary">
+                        Request Consultation →
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-top">
+                    <div class="service-icon">🤍</div>
+
+                    <span class="section-tag" style="background:#FFF0F5;color:#C47A98;">
+                        Astri's Curated Nanny Agency
+                    </span>
+
+                    <h3>Additional Professional Nannies Through Astri</h3>
+                </div>
+
+                <div class="service-body">
+                    <p>
+                        When you need extra caregivers—for older siblings, broader villa coverage, holiday stays, or multi-nanny support—Astri provides professional, dependable nannies through her agency.
+                    </p>
+
+                    <ul class="service-list">
+                        <li>Additional professional nannies recommended and provided via Astri</li>
+                        <li>Support for siblings, family holidays, and multi-child households</li>
+                        <li>Rates and working hours discussed directly with Owner Astri Pontoh</li>
+                    </ul>
+
+                    <a href="#consultation" class="btn btn-pink">
+                        Request Agency Nanny →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- TESTIMONIALS / FAMILY REVIEWS -->
+
+<section class="section testimonials" id="reviews">
+    <div class="container">
+
+        <div class="review-header">
+
+            <span class="section-tag">Testimonials</span>
+
+            <h2 class="section-title">
+                Heartfelt Words from Families
+            </h2>
+
+            <p class="section-description">
+                Every little smile and every happy moment means so much.
+                Discover the heartfelt experiences of families who have welcomed Astri into their homes and trusted her with their little ones.
+            </p>
+
+            <div class="review-rating">
+                <span class="stars">★★★★★</span>
+                <span>Family Experiences & Kind Words</span>
+            </div>
+
+        </div>
+
+
+        <div class="review-grid">
+
+            <!-- REVIEW 1 -->
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-quote">
+                    "Thank you, Astri is simply an incredible person!
+                    She loves kids so genuinely that our little ones
+                    barely left her side. Every day she cooked delicious
+                    food for them with all her heart. Over the course
+                    of our stay, she became a true member of our family.
+                    Thank you so much, Astri!"
+                </p>
+
+                <div class="review-divider"></div>
+
+                <div class="review-author">
+                    <div class="review-avatar">♡</div>
+                    <div>
+                        <strong>Happy Family</strong>
+                        <span>Personal Baby Care</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- REVIEW 2 -->
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-quote">
+                    "As a mom, I was completely touched by how Astri
+                    treats kids. So much patience, tenderness, and
+                    genuine love! She happily cooked for my little ones,
+                    and they ate with so much joy. Over these days,
+                    Astri became like family to us. My heartfelt thanks.
+                    Very happy with Astri!"
+                </p>
+
+                <div class="review-divider"></div>
+
+                <div class="review-author">
+                    <div class="review-avatar">♡</div>
+                    <div>
+                        <strong>Happy Family</strong>
+                        <span>Personal Baby Care</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- REVIEW 3 -->
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-quote">
+                    "Astri is a wonderful person. She loves kids so much.
+                    Recommend!"
+                </p>
+
+                <div class="review-divider"></div>
+
+                <div class="review-author">
+                    <div class="review-avatar">♡</div>
+                    <div>
+                        <strong>Happy Family</strong>
+                        <span>Family Recommendation</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- REVIEW 4 -->
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-quote">
+                    "Thanks to Astri for her care and professional
+                    babysitting. She also helped us find another nanny.
+                    She became like family to us. Highly recommend
+                    to everyone!"
+                </p>
+
+                <div class="review-divider"></div>
+
+                <div class="review-author">
+                    <div class="review-avatar">♡</div>
+                    <div>
+                        <strong>Happy Family</strong>
+                        <span>Baby Care & Nanny Agency</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- REVIEW 5 -->
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-quote">
+                    "Astri is a super professional nanny in Bali.
+                    She cares for the kids with so much love.
+                    Thank you for taking care of my kids, Astri!"
+                </p>
+
+                <div class="review-divider"></div>
+
+                <div class="review-author">
+                    <div class="review-avatar">♡</div>
+                    <div>
+                        <strong>Happy Family</strong>
+                        <span>Professional Baby Care</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- REVIEW 6 -->
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-quote">
+                    "She really loves my daughter, helped us find
+                    another nanny and a beautiful villa.
+                    Thank you, Astri, for your help!"
+                </p>
+
+                <div class="review-divider"></div>
+
+                <div class="review-author">
+                    <div class="review-avatar">♡</div>
+                    <div>
+                        <strong>Happy Family</strong>
+                        <span>Nanny & Family Assistance</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- REVIEW 7 -->
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-quote">
+                    "Thank you, Astri, for your help to our family
+                    with the nanny."
+                </p>
+
+                <div class="review-divider"></div>
+
+                <div class="review-author">
+                    <div class="review-avatar">T</div>
+                    <div>
+                        <strong>Tiw</strong>
+                        <span>Family Review</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="review-bottom">
+            <p>
+                Looking for someone who will care for your little ones
+                with genuine love and attention?
+            </p>
+
+            <a href="#consultation" class="btn btn-primary">
+                Talk to Astri Pontoh →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- RATE NOTICE -->
+
+<section class="rate-notice">
+    <div class="container">
+
+        <div class="notice-box">
+
+            <span class="section-tag">Personalized Arrangement</span>
+
+            <h2>Every Family Has Different Needs</h2>
+
+            <p>
+                We do not publish fixed rates or set working-hour templates online. Contact Owner Astri Pontoh directly to discuss personalized care arrangements, schedules, and availability.
+            </p>
+
+            <a href="https://wa.me/6282291969064" target="_blank" class="btn btn-primary">
+                Contact Astri Directly →
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CONSULTATION BUILDER -->
+
+<section class="section consultation" id="consultation">
+    <div class="container">
+
+        <div class="center">
+            <span class="section-tag">Plan Your Baby Care</span>
+
+            <h2 class="section-title">
+                Consultation & Schedule Request Builder
+            </h2>
+
+            <p class="section-description">
+                Select your care preferences below to prepare a clear consultation message for Owner Astri Pontoh. Rates and working hours are discussed directly with Astri.
+            </p>
+        </div>
+
+
+        <div class="consult-grid">
+
+            <!-- FORM -->
+
+            <div class="form-card">
+
+                <h3>Your Care Preferences</h3>
+
+                <div class="form-group">
+                    <label for="careType">1. Care Type</label>
+                    <select id="careType">
+                        <option>Personal Infant Care with Astri</option>
+                        <option>Additional Nanny via Agency</option>
+                        <option>Combined Care (Astri + Agency)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="children">2. Number of Children</label>
+                    <select id="children">
+                        <option>1 Child</option>
+                        <option>2 Children</option>
+                        <option>3 Children</option>
+                        <option>4 Children</option>
+                        <option>5+ Children</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ageGroup">3. Child Age Group</label>
+                    <select id="ageGroup">
+                        <option>Newborn / Young Infant</option>
+                        <option>Infant (6–12 Months)</option>
+                        <option>Toddler (1–3 Years)</option>
+                        <option>Preschool (3–5 Years)</option>
+                        <option>Mixed Age Groups</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="area">4. Preferred Bali Area</label>
+                    <select id="area">
+                        <option>Uluwatu</option>
+                        <option>Jimbaran</option>
+                        <option>Nusa Dua</option>
+                        <option>Seminyak</option>
+                        <option>Canggu</option>
+                        <option>Ubud</option>
+                        <option>Sanur</option>
+                        <option>Other / Not Decided</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="timing">5. Preferred Start & Timing Notes</label>
+                    <textarea id="timing" placeholder="Share your preferred start date, stay duration, or routine notes for Astri Pontoh..."></textarea>
+                </div>
+
+            </div>
+
+
+            <!-- SUMMARY -->
+
+            <div class="summary-card">
+
+                <span class="section-tag">Your Request</span>
+
+                <h3>Speak Directly with Astri Pontoh</h3>
+
+                <p>
+                    Rates and working hours are discussed personally with Owner Astri Pontoh based on your family's needs.
+                </p>
+
+                <div class="summary-item">
+                    <span>Care Type</span>
+                    <strong id="sumCare">Personal Infant Care with Astri</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Children</span>
+                    <strong id="sumChildren">1 Child</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Age Group</span>
+                    <strong id="sumAge">Newborn / Young Infant</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Bali Area</span>
+                    <strong id="sumArea">Uluwatu</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Start & Timing Notes</span>
+                    <strong id="sumTiming">To be discussed directly with Astri Pontoh</strong>
+                </div>
+
+                <div class="summary-actions">
+
+                    <button class="btn btn-primary" id="whatsappBtn">
+                        Send to WhatsApp ↗
+                    </button>
+
+                    <button class="btn btn-outline" id="emailBtn">
+                        Send via Email ✉
+                    </button>
+
+                    <button class="btn btn-pink" id="copyBtn">
+                        Copy Consultation Message
+                    </button>
+
+                </div>
+
+                <div class="copy-status" id="copyStatus" aria-live="polite"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FAQ -->
+
+<section class="section faq" id="faq">
+    <div class="container">
+
+        <div class="center">
+            <span class="section-tag">FAQ</span>
+
+            <h2 class="section-title">
+                Helpful Questions for Families
+            </h2>
+
+            <p class="section-description">
+                Find answers to common questions about Astri Pontoh's infant care and nanny agency services in Bali.
+            </p>
+        </div>
+
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How do I arrange rates and working hours with Astri Pontoh?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    We do not publish fixed rates or set hour templates online. Instead, please contact Owner Astri Pontoh directly via WhatsApp at +62 822 9196 9064 or email at astripontoh228@gmail.com so she can discuss rates, working hours, and availability tailored to your family.
+                </div>
+            </div>
+
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I work with Astri personally or request additional nannies through her agency?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    Yes. You can inquire about personal infant and baby care with Astri Pontoh, and whenever you need additional professional nannies—such as for older siblings, wider villa coverage, or family trips—Astri provides reliable nannies through her agency.
+                </div>
+            </div>
+
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Does Astri have experience with Russian, Kazakh, and Ukrainian families in Bali?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    Yes. Astri Pontoh has years of experience caring for babies and young children for families from Kazakhstan, Russia, and Ukraine in Bali, and parents warm to her genuine affection for children and attentive care.
+                </div>
+            </div>
+
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I reach Astri Pontoh directly?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    You can message or call Astri Pontoh on WhatsApp at +62 822 9196 9064, send an email to astripontoh228@gmail.com, or use the Consultation Builder above to prepare your message in one click.
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FINAL CTA -->
+
+<section class="final-cta">
+    <div class="container">
+
+        <span class="section-tag">Let's Talk About Your Family's Needs</span>
+
+        <h2>Your Baby Deserves Gentle & Loving Care</h2>
+
+        <p>
+            Connect with Astri Pontoh to discuss personal infant care or professional nanny services in Bali.
+        </p>
+
+        <a href="https://wa.me/6282291969064" target="_blank" class="btn btn-primary">
+            Consult Astri on WhatsApp →
+        </a>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <h2>Astri Pontoh</h2>
+
+                <p>
+                    Private infant & baby care and professional nanny agency in Bali for Russian, Kazakh, and Ukrainian families. Contact Owner Astri Pontoh directly to discuss rates and working hours.
+                </p>
+            </div>
+
+
+            <div class="footer-column">
+                <h3>Direct Contact</h3>
+
+                <p>📍 Bali, Indonesia</p>
+
+                <a href="https://wa.me/6282291969064" target="_blank">
+                    +62 822 9196 9064
+                </a>
+
+                <a href="mailto:astripontoh228@gmail.com">
+                    astripontoh228@gmail.com
+                </a>
+            </div>
+
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Astri</a>
+                <a href="#services">Agency & Care</a>
+                <a href="#reviews">Family Reviews</a>
+                <a href="#consultation">Consultation Builder</a>
+                <a href="#faq">Frequently Asked Questions</a>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="year"></span> Astri Pontoh — Private Infant Care & Nanny Agency in Bali.
+            </p>
+
+            <p style="margin-top:7px;">
+                Rates & working hours arranged via direct consultation with Astri Pontoh.
+            </p>
+
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+
+<a href="https://wa.me/6282291969064"
+   target="_blank"
+   class="whatsapp-float">
+   WhatsApp ↗
+</a>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// FOUNDER PHOTO SLIDER
+// Foto berganti otomatis setiap 4 detik. Tombol panah dan titik juga bisa digunakan.
+
+const founderSlider = document.getElementById('founderSlider');
+
+if (founderSlider) {
+    const founderSlides = Array.from(founderSlider.querySelectorAll('.founder-slide'));
+    const founderDots = Array.from(founderSlider.querySelectorAll('.founder-slider-dot'));
+    const previousPhoto = founderSlider.querySelector('.founder-slider-arrow.prev');
+    const nextPhoto = founderSlider.querySelector('.founder-slider-arrow.next');
+
+    let founderSlideIndex = 0;
+    let founderSlideTimer;
+
+    function showFounderSlide(index) {
+        founderSlideIndex = (index + founderSlides.length) % founderSlides.length;
+
+        founderSlides.forEach((slide, i) => {
+            slide.classList.toggle('active', i === founderSlideIndex);
+        });
+
+        founderDots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === founderSlideIndex);
+            dot.setAttribute('aria-current', i === founderSlideIndex ? 'true' : 'false');
+        });
+    }
+
+    function startFounderSlider() {
+        stopFounderSlider();
+        founderSlideTimer = setInterval(() => {
+            showFounderSlide(founderSlideIndex + 1);
+        }, 4000);
+    }
+
+    function stopFounderSlider() {
+        if (founderSlideTimer) clearInterval(founderSlideTimer);
+    }
+
+    previousPhoto.addEventListener('click', () => {
+        showFounderSlide(founderSlideIndex - 1);
+        startFounderSlider();
+    });
+
+    nextPhoto.addEventListener('click', () => {
+        showFounderSlide(founderSlideIndex + 1);
+        startFounderSlider();
+    });
+
+    founderDots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+            showFounderSlide(index);
+            startFounderSlider();
+        });
+    });
+
+    founderSlider.addEventListener('mouseenter', stopFounderSlider);
+    founderSlider.addEventListener('mouseleave', startFounderSlider);
+    founderSlider.addEventListener('focusin', stopFounderSlider);
+    founderSlider.addEventListener('focusout', startFounderSlider);
+
+    // Hormati pengaturan pengguna yang mengurangi animasi.
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        startFounderSlider();
+    }
+}
+
+
+// MOBILE MENU
+
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+
+    navLinks.classList.toggle('active');
+
+    menuToggle.textContent =
+        navLinks.classList.contains('active') ? '✕' : '☰';
+
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+
+    link.addEventListener('click', () => {
+
+        navLinks.classList.remove('active');
+        menuToggle.textContent = '☰';
+
+    });
+
+});
+
+
+// CONSULTATION BUILDER
+
+const careType = document.getElementById('careType');
+const children = document.getElementById('children');
+const ageGroup = document.getElementById('ageGroup');
+const area = document.getElementById('area');
+const timing = document.getElementById('timing');
+
+const sumCare = document.getElementById('sumCare');
+const sumChildren = document.getElementById('sumChildren');
+const sumAge = document.getElementById('sumAge');
+const sumArea = document.getElementById('sumArea');
+const sumTiming = document.getElementById('sumTiming');
+
+function updateSummary() {
+
+    sumCare.textContent = careType.value;
+    sumChildren.textContent = children.value;
+    sumAge.textContent = ageGroup.value;
+    sumArea.textContent = area.value;
+
+    sumTiming.textContent =
+        timing.value.trim() ||
+        'To be discussed directly with Astri Pontoh';
+
+}
+
+[careType,children,ageGroup,area,timing].forEach(element => {
+    element.addEventListener('input',updateSummary);
+});
+
+
+// GENERATE CONSULTATION MESSAGE
+
+function generateMessage() {
+
+    const notes = timing.value.trim() ||
+        'To be discussed directly with Astri Pontoh';
+
+    return `Hello Astri Pontoh,
+
+I would like to inquire about your infant care and nanny services in Bali.
+
+Here are my preferences:
+
+Care Type: ${careType.value}
+Number of Children: ${children.value}
+Child Age Group: ${ageGroup.value}
+Preferred Bali Area: ${area.value}
+Preferred Start & Timing Notes: ${notes}
+
+I would appreciate more information regarding your availability, rates, and working hours.
+
+Thank you. I look forward to hearing from you.
+
+Best regards.`;
+
+}
+
+
+// SEND TO WHATSAPP
+
+document.getElementById('whatsappBtn').addEventListener('click',() => {
+
+    const message = generateMessage();
+
+    const url = 'https://wa.me/6282291969064?text=' +
+        encodeURIComponent(message);
+
+    window.open(url,'_blank');
+
+});
+
+
+// SEND TO EMAIL
+
+document.getElementById('emailBtn').addEventListener('click',() => {
+
+    const subject = 'Infant Care & Nanny Service Consultation';
+
+    const body = generateMessage();
+
+    const url = 'mailto:astripontoh228@gmail.com?subject=' +
+        encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+
+    window.location.href = url;
+
+});
+
+
+// COPY CONSULTATION MESSAGE
+
+document.getElementById('copyBtn').addEventListener('click',async () => {
+
+    const message = generateMessage();
+    const status = document.getElementById('copyStatus');
+
+    try {
+
+        await navigator.clipboard.writeText(message);
+
+        status.textContent =
+            '✓ Consultation message copied successfully!';
+
+    } catch (error) {
+
+        status.textContent =
+            'Unable to copy. Please use WhatsApp or Email.';
+
+    }
+
+});
+
+
+// FAQ ACCORDION
+
+document.querySelectorAll('.faq-question').forEach(button => {
+
+    button.addEventListener('click',() => {
+
+        const current = button.parentElement;
+
+        document.querySelectorAll('.faq-item').forEach(item => {
+
+            if (item !== current) {
+                item.classList.remove('active');
+            }
+
+        });
+
+        current.classList.toggle('active');
+
+    });
+
+});
+
+
+// AUTOMATIC COPYRIGHT YEAR
+
+document.getElementById('year').textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
